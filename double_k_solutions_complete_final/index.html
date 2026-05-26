@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Double K Solutions | CV, SOP & Application Support</title>
+  <meta name="description" content="Double K Solutions provides professional CV writing, SOP writing and review, job application support and school application guidance." />
+  <style>
+    :root {
+      --blue: #0b3fae;
+      --deep-blue: #061d69;
+      --gold: #f9a51a;
+      --light: #f4f7ff;
+      --white: #ffffff;
+      --text: #10204a;
+      --muted: #5d6b93;
+      --border: #dfe7ff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: linear-gradient(135deg, #eef5ff, #ffffff);
+      color: var(--text);
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--deep-blue), var(--blue));
+      color: white;
+      padding: 22px 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      box-shadow: 0 8px 24px rgba(6, 29, 105, 0.18);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .logo {
+      width: 66px;
+      height: 66px;
+      border-radius: 50%;
+      background: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--deep-blue);
+      font-size: 28px;
+      font-weight: bold;
+      border: 4px solid var(--gold);
+      letter-spacing: -1px;
+    }
+
+    .brand h2 {
+      font-size: 24px;
+      margin-bottom: 4px;
+    }
+
+    .brand p {
+      font-size: 14px;
+      opacity: 0.92;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+      font-weight: bold;
+      font-size: 15px;
+    }
+
+    .hero {
+      padding: 70px 6% 55px;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 34px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #fff2d6;
+      color: #795000;
+      border: 1px solid #ffd489;
+      padding: 8px 13px;
+      border-radius: 999px;
+      font-weight: bold;
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(35px, 5.4vw, 62px);
+      color: var(--deep-blue);
+      line-height: 1.06;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero p {
+      font-size: 21px;
+      line-height: 1.55;
+      margin-bottom: 25px;
+      color: #263a73;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 22px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(6, 29, 105, 0.18);
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: var(--deep-blue);
+    }
+
+    .btn-secondary {
+      background: var(--deep-blue);
+      color: white;
+    }
+
+    .document-card {
+      min-height: 410px;
+      border-radius: 32px;
+      background: linear-gradient(135deg, #ffffff 0%, #eaf1ff 55%, #d8e5ff 100%);
+      box-shadow: 0 20px 50px rgba(3, 31, 98, 0.18);
+      padding: 30px;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid #d9e5ff;
+    }
+
+    .document-card::before {
+      content: "";
+      position: absolute;
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      background: rgba(249, 165, 26, 0.18);
+      right: -70px;
+      top: -70px;
+    }
+
+    .doc-stack {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      gap: 18px;
+      max-width: 430px;
+      margin: auto;
+    }
+
+    .doc-item {
+      background: white;
+      border: 1px solid var(--border);
+      border-left: 6px solid var(--gold);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: 0 12px 25px rgba(13, 71, 161, 0.10);
+    }
+
+    .doc-item h3 {
+      color: var(--deep-blue);
+      margin-bottom: 8px;
+      font-size: 20px;
+    }
+
+    .doc-item p {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    section {
+      padding: 58px 6%;
+    }
+
+    .section-title {
+      font-size: 36px;
+      color: var(--deep-blue);
+      margin-bottom: 14px;
+      text-align: center;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 30px;
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .services, .process, .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .service, .step, .feature {
+      background: white;
+      border-radius: 22px;
+      padding: 25px;
+      box-shadow: 0 10px 30px rgba(13, 71, 161, 0.11);
+      border-top: 5px solid var(--gold);
+      line-height: 1.55;
+    }
+
+    .service h3, .step h3, .feature h3 {
+      color: var(--deep-blue);
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+
+    .service p, .step p, .feature p {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .about-wrap {
+      background: var(--deep-blue);
+      color: white;
+      border-radius: 32px;
+      padding: 40px;
+      line-height: 1.7;
+      font-size: 18px;
+      max-width: 1050px;
+      margin: auto;
+      box-shadow: 0 20px 45px rgba(6, 29, 105, 0.25);
+    }
+
+    .about-wrap h2 {
+      color: white;
+      margin-bottom: 12px;
+      font-size: 32px;
+    }
+
+    .about-wrap p {
+      opacity: 0.94;
+      margin-bottom: 14px;
+    }
+
+    .enquiry {
+      max-width: 850px;
+      margin: auto;
+      background: white;
+      padding: 35px;
+      border-radius: 28px;
+      box-shadow: 0 12px 35px rgba(13, 71, 161, 0.16);
+      text-align: center;
+      border: 1px solid var(--border);
+    }
+
+    .enquiry p {
+      font-size: 18px;
+      line-height: 1.7;
+      color: var(--muted);
+      margin-bottom: 22px;
+    }
+
+    .contact-box {
+      max-width: 850px;
+      margin: auto;
+      background: white;
+      padding: 35px;
+      border-radius: 28px;
+      box-shadow: 0 12px 35px rgba(13, 71, 161, 0.16);
+      text-align: center;
+    }
+
+    .contact-box p {
+      font-size: 20px;
+      margin: 12px 0;
+    }
+
+    .faq {
+      max-width: 900px;
+      margin: auto;
+      display: grid;
+      gap: 15px;
+    }
+
+    details {
+      background: white;
+      border-radius: 18px;
+      padding: 18px 22px;
+      box-shadow: 0 8px 22px rgba(13, 71, 161, 0.10);
+      border: 1px solid var(--border);
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: bold;
+      color: var(--deep-blue);
+      font-size: 17px;
+    }
+
+    details p {
+      color: var(--muted);
+      line-height: 1.6;
+      margin-top: 12px;
+    }
+
+    footer {
+      background: var(--deep-blue);
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 850px) {
+      nav { width: 100%; }
+      nav a { margin-left: 0; margin-right: 14px; display: inline-block; margin-top: 8px; }
+      .hero { grid-template-columns: 1fr; padding-top: 45px; }
+      .document-card { min-height: auto; }
+      .brand h2 { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo" style="background:white;border:none;width:90px;height:90px;"><img src="dk-logo.jpeg" alt="Double K Solutions Logo" style="width:100%;height:100%;object-fit:contain;border-radius:50%;"></div>
+      <div>
+        <h2>Double K Solutions</h2>
+        <p>CV, SOP & Application Support</p>
+      </div>
+    </div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#about">About</a>
+      <a href="#enquiry">Enquiry</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <div class="badge">Professional Writing & Application Support</div>
+        <h1>Strong CVs, SOPs and Applications for <span>Global Opportunities</span></h1>
+        <p>Double K Solutions helps students and professionals prepare clear, polished and convincing documents for school applications, job applications and career progression in the UK, USA, Canada and other international destinations.</p>
+        <div class="buttons">
+          <a class="btn btn-primary" href="mailto:doubleKsol@outlook.com?subject=Double%20K%20Solutions%20Enquiry">Send Enquiry via Email</a>
+          <a class="btn btn-secondary" href="https://wa.me/447990557229">Chat on WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="document-card">
+        <div class="doc-stack">
+          <div class="doc-item">
+            <h3>CV Writing & Review</h3>
+            <p>Professional CVs tailored for Ghana, UK, Canada, Luxembourg and international opportunities.</p>
+          </div>
+          <div class="doc-item">
+            <h3>SOP Writing & Review</h3>
+            <p>Clear, personalised statements that communicate your academic goals and suitability.</p>
+          </div>
+          <div class="doc-item">
+            <h3>Applications Support</h3>
+            <p>Guidance for school applications, job applications and supporting documents.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2 class="section-title">Our Core Services</h2>
+      <p class="section-subtitle">Focused support for people who need strong documents and well-prepared applications, not travel and tour services.</p>
+
+      <div class="services">
+        <div class="service">
+          <h3>Professional CV Writing</h3>
+          <p>We create clear, modern and targeted CVs for graduates, healthcare workers, skilled professionals and international job seekers applying to opportunities in the UK, USA, Canada and other countries.</p>
+        </div>
+        <div class="service">
+          <h3>CV Review & Improvement</h3>
+          <p>We review existing CVs, improve structure, grammar, wording, achievements and role alignment.</p>
+        </div>
+        <div class="service">
+          <h3>Statement of Purpose Writing</h3>
+          <p>We help you write a strong SOP that explains your background, goals, course interest and future plans professionally.</p>
+        </div>
+        <div class="service">
+          <h3>SOP Review & Editing</h3>
+          <p>We refine your SOP for clarity, flow, tone, grammar and stronger academic or professional presentation.</p>
+        </div>
+        <div class="service">
+          <h3>School Application Support</h3>
+          <p>We support international school applications by helping prepare documents and strengthen personal statements or application responses.</p>
+        </div>
+        <div class="service">
+          <h3>Job Application Support</h3>
+          <p>We assist with job application answers, supporting statements, cover letters and role-specific document preparation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <h2 class="section-title">How We Work</h2>
+      <p class="section-subtitle">A simple, professional process designed to make your documents clearer, stronger and better aligned to your goal.</p>
+
+      <div class="process">
+        <div class="step">
+          <h3>1. Send Your Details</h3>
+          <p>Tell us what you need, the opportunity you are applying for, and any deadline you are working with.</p>
+        </div>
+        <div class="step">
+          <h3>2. Document Review</h3>
+          <p>We review your background, draft documents, advert, course details or application instructions.</p>
+        </div>
+        <div class="step">
+          <h3>3. Writing & Editing</h3>
+          <p>We prepare or refine your CV, SOP, cover letter or application responses with professional wording.</p>
+        </div>
+        <div class="step">
+          <h3>4. Final Delivery</h3>
+          <p>You receive a polished document that is ready for submission or final personal review.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Why Choose Double K Solutions?</h2>
+      <p class="section-subtitle">Our support is practical, personalised and focused on helping your documents present you with confidence.</p>
+
+      <div class="features">
+        <div class="feature">
+          <h3>Personalised Writing</h3>
+          <p>We avoid generic documents and tailor your content around your experience, target role, course or institution.</p>
+        </div>
+        <div class="feature">
+          <h3>Clear Professional Language</h3>
+          <p>Your documents are written in a polished, confident and easy-to-read style suitable for formal applications.</p>
+        </div>
+        <div class="feature">
+          <h3>UK, USA, Canada & Other Countries</h3>
+          <p>We support documents for international school and job applications, including opportunities in the UK, USA, Canada and other destinations.</p>
+        </div>
+        <div class="feature">
+          <h3>Application-Focused Support</h3>
+          <p>We focus on what the application is asking for and help you respond with structure, relevance and impact.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="about-wrap">
+        <h2>About Double K Solutions</h2>
+        <p>Double K Solutions supports students, graduates and professionals who need stronger written documents for school and job applications in the UK, USA, Canada and other international destinations. Our work focuses on CV writing and review, statement of purpose writing and review, cover letters, supporting statements and application guidance.</p>
+        <p>We understand that a good opportunity can depend on how clearly your experience, goals and strengths are presented. That is why we help you organise your background into a professional document that is focused, credible and relevant.</p>
+      </div>
+    </section>
+
+    <section id="enquiry">
+      <h2 class="section-title">Make an Enquiry</h2>
+      <div class="enquiry">
+        <p>Send your enquiry by email with the service you need, your deadline and any draft document you already have. We will respond with the next steps.</p>
+        <a class="btn btn-primary" href="mailto:doubleKsol@outlook.com?subject=Double%20K%20Solutions%20Enquiry&body=Hello%20Double%20K%20Solutions,%0D%0A%0D%0AI%20would%20like%20help%20with:%0D%0A%0D%0ADeadline:%0D%0A%0D%0AAdditional%20details:%0D%0A">Send Enquiry via Email</a>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <div class="faq">
+        <details>
+          <summary>Can you write a CV from scratch?</summary>
+          <p>Yes. You can send your details, work history, education and target role, and we will prepare a professional CV for you.</p>
+        </details>
+        <details>
+          <summary>Can you review my existing SOP or CV?</summary>
+          <p>Yes. We can review, edit, restructure and improve your existing document to make it clearer and stronger.</p>
+        </details>
+        <details>
+          <summary>Do you help with job application answers?</summary>
+          <p>Yes. We support cover letters, supporting statements, competency examples and role-specific application responses.</p>
+        </details>
+        <details>
+          <summary>Do you guarantee admission or employment?</summary>
+          <p>No. We do not guarantee admission or employment. We help you prepare stronger documents and applications for submission.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Contact Us</h2>
+      <div class="contact-box">
+        <p><strong>WhatsApp/Phone:</strong> +447990557229 | +233597735145</p>
+        <p><strong>Email:</strong> doubleKsol@outlook.com</p>
+        
+        <div class="buttons" style="justify-content:center; margin-top:22px;">
+          <a class="btn btn-primary" href="mailto:doubleKsol@outlook.com?subject=Double%20K%20Solutions%20Enquiry">Email Us</a>
+          <a class="btn btn-secondary" href="https://wa.me/447990557229">Message on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Double K Solutions. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
